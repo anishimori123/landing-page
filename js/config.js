@@ -3,7 +3,7 @@
 // After editing, save to GitHub and refresh the page.
 // ============================================================
 window.CONFIG = {
-  version: "1.8.3",
+  version: "1.8.4",
   name: "Atsuwatti Escobar Nishiburton",
 
   // Your own time zone (used for "tomorrow"/"yesterday" on the clocks)
@@ -85,6 +85,7 @@ window.CONFIG = {
     { name: "Alpaca", url: "https://app.alpaca.markets/" },
     { name: "AtsuMail", url: "https://anishimori123.github.io/AtsuMail/" },
     { name: "News: people I follow", url: "https://anishimori123.github.io/News/" },
+    { name: "Stream", url: "https://anishimori123.github.io/stream/" },
   ],
 
   // News box: one tab per source, one button per genre (official RSS feeds).
