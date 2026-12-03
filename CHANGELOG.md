@@ -25,6 +25,7 @@ Newest first. Never delete or rewrite old entries.
 
 | Version | Date | Time | Summary |
 |---|---|---|---|
+| [**v1.8.4**](#v184--2026-12-03-time-spent-2-min) | 2026-12-03 | 2 min | 📺 Quick link to my Stream app |
 | [**v1.8.3**](#v183--2026-11-27-time-spent-2-min) | 2026-11-27 | 2 min | 📰 Quick link to "News: people I follow" |
 | [**v1.8.2**](#v182--2026-11-27-time-spent-2-min) | 2026-11-27 | 2 min | 🐙 GitHub profile link in My projects |
 | [**v1.8.1**](#v181--2026-11-27-time-spent-3-min) | 2026-11-27 | 3 min | 🏷️ Version number next to my name |
@@ -51,6 +52,10 @@ Newest first. Never delete or rewrite old entries.
 | [**v1.1.1**](#v111--2026-11-25-time-spent-3-min) | 2026-11-25 | 3 min | 😎 Greeting uses my nickname |
 | [**v1.1.0**](#v110--2026-11-25-time-spent-25-min) | 2026-11-25 | 25 min | 🕐 City drop-down on each clock; weather retries; growth charts |
 | [**v1.0.0**](#v100--2026-11-25-time-spent-30-min) | 2026-11-25 | 30 min | 🏠 First version: search, clocks, weather (today + 7 days), to-do, links |
+
+## v1.8.4 — 2026-12-03 (time spent: ~2 min)
+- **What changed:** New button in **Quick links**: **Stream**, which opens my Stream app https://anishimori123.github.io/stream/ in a new tab.
+- **Why:** One click from my start page to Japan TV, interviews, mixtapes and podcasts.
 
 ## v1.8.3 — 2026-11-27 (time spent: ~2 min)
 - **What changed:** New button in **Quick links**: **News: people I follow**, which opens my News page https://anishimori123.github.io/News/ in a new tab.
