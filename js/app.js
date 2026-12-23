@@ -150,18 +150,21 @@
 
   const cityKey = (c) => `${c.lat.toFixed(2)},${c.lon.toFixed(2)}`;
 
-  // One time only: a city list saved in this browser hides new starting cities,
-  // so put Las Vegas (new in v1.8.5) into it, right after Los Angeles.
-  // If I remove it later, it stays removed.
-  if (!store.get("lp.lasVegasAdded", false)) {
+  // One time only: a city list saved in this browser hides changes to the starting
+  // cities, so put Las Vegas right after San Carlos in it (v1.8.7).
+  // If I removed Las Vegas (or remove it later), it stays removed.
+  if (!store.get("lp.lasVegasPlaced", false)) {
     const vegas = C.cities.find((c) => c.name === "Las Vegas");
-    if (vegas && store.get("lp.cities", null) && !cities.some((c) => cityKey(c) === cityKey(vegas))) {
-      const la = cities.findIndex((c) => c.name === "Los Angeles");
-      const at = la < 0 ? cities.length : la + 1;
-      cities = [...cities.slice(0, at), vegas, ...cities.slice(at)];
+    const isVegas = (c) => cityKey(c) === cityKey(vegas);
+    // lp.lasVegasAdded was set by v1.8.5: added before but missing now = I removed it
+    const removed = store.get("lp.lasVegasAdded", false) && !cities.some(isVegas);
+    if (vegas && store.get("lp.cities", null) && !removed) {
+      const others = cities.filter((c) => !isVegas(c));
+      const at = others.findIndex((c) => c.name === "San Carlos") + 1; // no San Carlos: goes first
+      cities = [...others.slice(0, at), vegas, ...others.slice(at)];
       store.set("lp.cities", cities);
     }
-    store.set("lp.lasVegasAdded", true);
+    store.set("lp.lasVegasPlaced", true);
   }
 
   const cacheKey = () => cities.map(cityKey).join("|") + "|" + C.temperatureUnit;

@@ -3,7 +3,7 @@
 // After editing, save to GitHub and refresh the page.
 // ============================================================
 window.CONFIG = {
-  version: "1.8.6",
+  version: "1.8.7",
   name: "Atsuwatti Escobar Nishiburton",
 
   // Your own time zone (used for "tomorrow"/"yesterday" on the clocks)
@@ -48,8 +48,8 @@ window.CONFIG = {
   // the page remembers your list in this browser.
   cities: [
     { name: "San Carlos", lat: 37.5072, lon: -122.2605 },
-    { name: "Los Angeles", lat: 34.0522, lon: -118.2437 },
     { name: "Las Vegas", lat: 36.175, lon: -115.1372 },
+    { name: "Los Angeles", lat: 34.0522, lon: -118.2437 },
     { name: "Carlsbad", lat: 33.1581, lon: -117.3506 },
     { name: "Palm Desert", lat: 33.7222, lon: -116.3745 },
     { name: "New York", lat: 40.7128, lon: -74.006 },

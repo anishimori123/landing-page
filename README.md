@@ -12,7 +12,7 @@ My own browser start page, the way I want it. Dark theme, like AtsuMail.
 - 🗓️ **Month view** of my Google Calendar with event boxes in each day (like my phone widget). Click a day or an event
 - 📅 **My calendar:** all my Google calendars. Add, change and delete events. Sign in with Google once
 - 🕐 **World clocks** with seconds: San Carlos (shows PST in winter and PDT in summer by itself), New York, London, Tokyo by default. Live, with day/night and "tomorrow" when it's already the next day there. Click a clock's city name to pick another city (remembered in this browser)
-- 🌤️ **Weather in one shot** (°F and °C): San Carlos, Los Angeles, Las Vegas, Carlsbad, Palm Desert, New York
+- 🌤️ **Weather in one shot** (°F and °C): San Carlos, Las Vegas, Los Angeles, Carlsbad, Palm Desert, New York
   - **Today** view: now, high/low, rain chance (when 30% or more)
   - **7 days** view: a table comparing every city for the week, with the date under each day
   - ＋ add any city, ✕ remove one (remembered in this browser)
