@@ -162,6 +162,7 @@ button:hover { border-color: var(--accent); }
 .week { width: 100%; border-collapse: collapse; min-width: 640px; }
 .week th, .week td { padding: 8px 6px; text-align: center; border-bottom: 1px solid var(--border); white-space: nowrap; }
 .week th { font-size: 12px; color: var(--muted); font-weight: 600; }
+.week th .date { display: block; font-size: 11px; font-weight: 400; }
 .week th:first-child, .week td:first-child { text-align: left; position: sticky; left: 0; background: var(--card); }
 .week td .icon { font-size: 18px; display: block; }
 .week td .hl { font-size: 13px; }

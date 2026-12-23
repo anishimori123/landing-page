@@ -14,7 +14,7 @@ My own browser start page, the way I want it. Dark theme, like AtsuMail.
 - 🕐 **World clocks** with seconds: San Carlos (shows PST in winter and PDT in summer by itself), New York, London, Tokyo by default. Live, with day/night and "tomorrow" when it's already the next day there. Click a clock's city name to pick another city (remembered in this browser)
 - 🌤️ **Weather in one shot** (°F and °C): San Carlos, Los Angeles, Las Vegas, Carlsbad, Palm Desert, New York
   - **Today** view: now, high/low, rain chance (when 30% or more)
-  - **7 days** view: a table comparing every city for the week
+  - **7 days** view: a table comparing every city for the week, with the date under each day
   - ＋ add any city, ✕ remove one (remembered in this browser)
 - 📰 **News:** Bloomberg headlines by genre (official RSS feeds via rss2json.com), and a 日経 tab with buttons to Nikkei sections + Nikkei search
 - ✅ **To-do list:** type and press Enter, tick, delete, "Clear done". Signed in to Google, it syncs with **Google Tasks**, so my PC and my Pixel show the same list
