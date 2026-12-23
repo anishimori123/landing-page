@@ -25,6 +25,7 @@ Newest first. Never delete or rewrite old entries.
 
 | Version | Date | Time | Summary |
 |---|---|---|---|
+| [**v1.8.7**](#v187--2026-12-22-time-spent-3-min) | 2026-12-22 | 3 min | 🎰 Las Vegas moved up, right after San Carlos |
 | [**v1.8.6**](#v186--2026-12-22-time-spent-5-min) | 2026-12-22 | 5 min | 🏨 Hotel ticker in My projects; dates in the 7-day weather |
 | [**v1.8.5**](#v185--2026-12-22-time-spent-5-min) | 2026-12-22 | 5 min | 🎰 Las Vegas weather, right after Los Angeles |
 | [**v1.8.4**](#v184--2026-12-03-time-spent-2-min) | 2026-12-03 | 2 min | 📺 Quick link to my Stream app |
@@ -54,6 +55,11 @@ Newest first. Never delete or rewrite old entries.
 | [**v1.1.1**](#v111--2026-11-25-time-spent-3-min) | 2026-11-25 | 3 min | 😎 Greeting uses my nickname |
 | [**v1.1.0**](#v110--2026-11-25-time-spent-25-min) | 2026-11-25 | 25 min | 🕐 City drop-down on each clock; weather retries; growth charts |
 | [**v1.0.0**](#v100--2026-11-25-time-spent-30-min) | 2026-11-25 | 30 min | 🏠 First version: search, clocks, weather (today + 7 days), to-do, links |
+
+## v1.8.7 — 2026-12-22 (time spent: ~3 min)
+- **What changed:** In the weather box, **Las Vegas** now comes right after San Carlos (before it was after Los Angeles). A city list saved in the browser is reordered one time too; if I removed Las Vegas, it stays removed.
+- **Why:** I want Las Vegas directly under San Carlos.
+- **Tested:** In a simulated browser with sample weather: new visitor, saved lists with and without Las Vegas, and removing it then reloading.
 
 ## v1.8.6 — 2026-12-22 (time spent: ~5 min)
 - **What changed:**
