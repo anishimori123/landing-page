@@ -25,6 +25,7 @@ Newest first. Never delete or rewrite old entries.
 
 | Version | Date | Time | Summary |
 |---|---|---|---|
+| [**v1.8.5**](#v185--2026-12-22-time-spent-5-min) | 2026-12-22 | 5 min | 🎰 Las Vegas weather, right after Los Angeles |
 | [**v1.8.4**](#v184--2026-12-03-time-spent-2-min) | 2026-12-03 | 2 min | 📺 Quick link to my Stream app |
 | [**v1.8.3**](#v183--2026-11-27-time-spent-2-min) | 2026-11-27 | 2 min | 📰 Quick link to "News: people I follow" |
 | [**v1.8.2**](#v182--2026-11-27-time-spent-2-min) | 2026-11-27 | 2 min | 🐙 GitHub profile link in My projects |
@@ -52,6 +53,11 @@ Newest first. Never delete or rewrite old entries.
 | [**v1.1.1**](#v111--2026-11-25-time-spent-3-min) | 2026-11-25 | 3 min | 😎 Greeting uses my nickname |
 | [**v1.1.0**](#v110--2026-11-25-time-spent-25-min) | 2026-11-25 | 25 min | 🕐 City drop-down on each clock; weather retries; growth charts |
 | [**v1.0.0**](#v100--2026-11-25-time-spent-30-min) | 2026-11-25 | 30 min | 🏠 First version: search, clocks, weather (today + 7 days), to-do, links |
+
+## v1.8.5 — 2026-12-22 (time spent: ~5 min)
+- **What changed:** **Las Vegas** is now in the weather box, right after Los Angeles, in both the Today and 7 days views. If this browser already has its own saved city list, Las Vegas is added to that list one time; if I remove it with ✕, it stays removed.
+- **Why:** I want to see Las Vegas weather next to my other cities.
+- **Tested:** In a simulated browser with sample weather: new visitor, saved list, Las Vegas already on the list, and removing it then reloading.
 
 ## v1.8.4 — 2026-12-03 (time spent: ~2 min)
 - **What changed:** New button in **Quick links**: **Stream**, which opens my Stream app https://anishimori123.github.io/stream/ in a new tab.

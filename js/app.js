@@ -149,6 +149,21 @@
   let weatherData = null;
 
   const cityKey = (c) => `${c.lat.toFixed(2)},${c.lon.toFixed(2)}`;
+
+  // One time only: a city list saved in this browser hides new starting cities,
+  // so put Las Vegas (new in v1.8.5) into it, right after Los Angeles.
+  // If I remove it later, it stays removed.
+  if (!store.get("lp.lasVegasAdded", false)) {
+    const vegas = C.cities.find((c) => c.name === "Las Vegas");
+    if (vegas && store.get("lp.cities", null) && !cities.some((c) => cityKey(c) === cityKey(vegas))) {
+      const la = cities.findIndex((c) => c.name === "Los Angeles");
+      const at = la < 0 ? cities.length : la + 1;
+      cities = [...cities.slice(0, at), vegas, ...cities.slice(at)];
+      store.set("lp.cities", cities);
+    }
+    store.set("lp.lasVegasAdded", true);
+  }
+
   const cacheKey = () => cities.map(cityKey).join("|") + "|" + C.temperatureUnit;
 
   async function fetchWeather() {
