@@ -3,7 +3,7 @@
 // After editing, save to GitHub and refresh the page.
 // ============================================================
 window.CONFIG = {
-  version: "1.8.5",
+  version: "1.8.6",
   name: "Atsuwatti Escobar Nishiburton",
 
   // Your own time zone (used for "tomorrow"/"yesterday" on the clocks)
@@ -76,6 +76,7 @@ window.CONFIG = {
     { name: "Myojin", note: "trading bots", url: "https://github.com/anishimori123/Myojin" },
     { name: "Myojin sheet", note: "test spreadsheet", url: "https://docs.google.com/spreadsheets/d/1tOl09Ill4jKm9hig-9r-oT2gvQVX_Dwg7Z9WKoGEglM/edit?gid=0#gid=0" },
     { name: "AtsuMail", note: "mail reader", url: "https://github.com/anishimori123/AtsuMail" },
+    { name: "Hotel ticker", note: "hotel prices", url: "https://claude.ai/artifact/PB8HgECmv3du8Noq39HcXf" },
     { name: "landing-page", note: "this page", url: "https://github.com/anishimori123/landing-page" },
   ],
 

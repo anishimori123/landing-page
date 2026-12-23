@@ -254,6 +254,11 @@
     return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "short" });
   }
 
+  // "Dec 23" under the weekday in the 7 days table
+  function dayDate(iso) {
+    return new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  }
+
   function renderWeather(updatedAt) {
     document.querySelectorAll(".switch button").forEach((b) => b.classList.toggle("on", b.dataset.mode === mode));
     const box = $("#weather");
@@ -279,7 +284,7 @@
       })));
     } else {
       const days = weatherData[0].daily.time;
-      const head = el("tr", {}, el("th", {}, "City"), days.map((d, i) => el("th", {}, dayLabel(d, i))));
+      const head = el("tr", {}, el("th", {}, "City"), days.map((d, i) => el("th", {}, dayLabel(d, i), el("span", { class: "date" }, dayDate(d)))));
       const rows = cities.map((c, i) => {
         const d = weatherData[i].daily;
         return el("tr", {},
