@@ -3,7 +3,7 @@
 // After editing, save to GitHub and refresh the page.
 // ============================================================
 window.CONFIG = {
-  version: "1.8.8",
+  version: "1.8.9",
   name: "Atsuwatti Escobar Nishiburton",
 
   // Your own time zone (used for "tomorrow"/"yesterday" on the clocks)
@@ -78,6 +78,7 @@ window.CONFIG = {
     { name: "AtsuMail", note: "mail reader", url: "https://github.com/anishimori123/AtsuMail" },
     { name: "Hotel ticker", note: "hotel prices", url: "https://claude.ai/artifact/PB8HgECmv3du8Noq39HcXf" },
     { name: "My sheet", note: "Google Sheet", url: "https://docs.google.com/spreadsheets/d/1gYmPFgHHi3HiUaCAJ_WzmlfkhtzfTqTnKMRhRgpPiIw/edit" },
+    { name: "My graphs", note: "private page", url: "https://claude.ai/artifact/28JStftbp5DuRSMAEX7JXa" },
     { name: "landing-page", note: "this page", url: "https://github.com/anishimori123/landing-page" },
   ],
 
